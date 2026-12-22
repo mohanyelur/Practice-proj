@@ -1,2 +1,0 @@
-# Practice-proj
-Practice-proj
